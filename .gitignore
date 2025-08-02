@@ -1,0 +1,4 @@
+# Obsidian settings
+
+.obsidian/*.json
+.obsidian/themes/
